@@ -1,10 +1,4 @@
-<div align="center">
-
-# Autonomous Robot Navigation System
-
-## KPP Pelatihan Dasar
-
-</div>
+# KPP Pelatihan Dasar: Autonomous Robot Navigation System
 
 Autonomous Robot Navigation System merupakan program yang dirancang untuk menentukan rute optimal bagi sebuah robot otonom dalam menavigasi jaringan jalan dari titik awal (**S**) menuju titik tujuan (**T**). Setiap jalan memiliki panjang dasar dan kemungkinan terdapat *obstacle* yang menambah konsumsi energi robot saat melintasinya. Program bertujuan menentukan jalur dengan **total konsumsi energi minimum** berdasarkan beberapa kondisi, yaitu:
 - Pengaruh waktu perjalanan (jam ganjil dan genap).
