@@ -98,3 +98,25 @@ Alasan:
 - Alur cerita kurang (5/10)
 - Quest yang tersedia hanya 15 quest
 ```
+
+## Cara Menjalankan
+
+Butuh compiler C++ yang mendukung C++17, misalnya `g++` versi 9 atau lebih baru. Di Windows, gunakan MinGW-w64.
+<br>
+Jalankan dari folder tempat `kpp.cpp` berada. Program membaca input dari keyboard (stdin), 
+
+Windows (Command Prompt):
+
+```
+cd <folder>
+g++ -std=c++17 kpp.cpp -o kpp
+kpp.exe
+```
+
+Linux, MacOS, atau Windows (PowerShell):
+
+```
+cd <folder>
+g++ -std=c++17 kpp.cpp -o kpp
+./kpp
+```
