@@ -73,6 +73,8 @@ S T
 Robot gagal dalam mencapai tujuan :(
 ```
 
+## Cara Menjalankan
+
 Butuh compiler C++ yang mendukung C++17, misalnya `g++` versi 9 atau lebih baru. Di Windows, gunakan MinGW-w64.
 <br>
 Jalankan dari folder tempat `kpp.cpp` berada. Program membaca input dari keyboard (stdin), 
