@@ -4,7 +4,7 @@ Challenge ini bertujuan untuk mengendalikan sebuah motor DC menggunakan konfigur
 
 ## Rangkaian
 
-![Rangkaian](assets/rangkaian-half-bridge.png)
+![image](assets/rangkaian-half-bridge.png)
 
 ## Program Arduino
 
