@@ -1,4 +1,4 @@
-## Deskripsi
+# OpenCV
 
 Dua program Python berbasis OpenCV untuk pengolahan gambar:
 - **soal1.py:** mendeteksi paprika merah, oranye, kuning, dan hijau berdasarkan warna HSV, lalu memberi *bounding box* dan nama warna pada masing-masing paprika.

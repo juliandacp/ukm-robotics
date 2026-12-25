@@ -1,6 +1,5 @@
 # Bash Script Automation
 
-## Deskripsi
 Script ini menggunakan menu interaktif sehingga pengguna dapat menjalankan beberapa perintah umum tanpa perlu mengetik perintah panjang secara manual
 
 ## Fitur
@@ -13,6 +12,8 @@ Script ini menggunakan menu interaktif sehingga pengguna dapat menjalankan beber
 - Update sistem Ubuntu (`apt update && apt upgrade`)
 
 ### Cara Menjalankan
-   ```bash
-   chmod +x bashscript.sh
-   ./bashscript.sh
+
+```bash
+chmod +x bashscript.sh
+./bashscript.sh
+```

@@ -1,4 +1,4 @@
-# KPP RIVAL: Challenge Half Bridge Motor Driver
+# Challenge Half Bridge Motor Driver
 
 Challenge ini bertujuan untuk mengendalikan sebuah motor DC menggunakan konfigurasi **Half Bridge Driver** yang terdiri dari transistor **PMOS** dan **NMOS**. Arduino digunakan untuk memberikan sinyal PWM sehingga motor dapat dinyalakan dan dimatikan secara terkontrol. Pada implementasi ini, motor berputar selama beberapa detik, kemudian berhenti, dan proses tersebut berulang secara terus-menerus.
 

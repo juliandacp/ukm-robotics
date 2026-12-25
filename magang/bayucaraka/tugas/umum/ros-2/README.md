@@ -2,7 +2,7 @@
 
 Kumpulan program ROS 2 berbasis C++ yang menerapkan komunikasi antar-*node* menggunakan **publisher**, **subscriber**, dan **service**.
 
-## Task 1: Robot Analyzer
+### Task 1: Robot Analyzer
 
 Memantau lokasi dan baterai robot, lalu memperkirakan sisa waktunya.
 
@@ -12,7 +12,7 @@ Memantau lokasi dan baterai robot, lalu memperkirakan sisa waktunya.
 | `publisher` | `battery` | Mengirim level baterai ke `/battery`, mulai 100% dan berkurang 2% per detik. Memberi peringatan di bawah 20% |
 | `subscriber` | `robot` | Menghitung estimasi waktu: `baterai / (lokasi * 0.1)`. Jika kurang dari 10 detik, muncul peringatan perlu diisi daya |
 
-## Task 2: Emergency Analyzer
+### Task 2: Emergency Analyzer
 
 Memantau suhu dan kecepatan robot, serta menyediakan *emergency stop*.
 
