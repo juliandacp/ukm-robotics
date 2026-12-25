@@ -1,12 +1,12 @@
 # Mini Rover
 
-Final project ini adalah pembuatan **Mini Rover**, yaitu robot beroda berukuran kecil yang dikendalikan lewat Bluetooth dan harus bisa memindai ArUco marker. Project ini terdiri dari program deteksi ArUco marker untuk bagian pemindaian dan aplikasi Android untuk mengendalikan rover.
+Final project ini adalah pembuatan **Mini Rover**, yaitu robot beroda berukuran kecil yang dikendalikan lewat Bluetooth dan harus bisa memindai ArUco marker. Project ini terdiri dari program deteksi ArUco marker untuk bagian pemindaian dan aplikasi Android untuk mengendalikan rover:
+- **ArUco Marker Detection:** Program berbasis C++ dan OpenCV untuk mendeteksi ArUco marker dari dictionary **DICT_5X5_1000** melalui kamera IP. Program menampilkan kotak, ID, dan titik pusat setiap marker, serta mencetak ID dan koordinat pusatnya di terminal.
+- **PSP Controller:** Aplikasi Android buatan MIT App Inventor untuk mengendalikan Mini Rover lewat Bluetooth. Tersedia tombol arah dan stop, serta slider (0–99) untuk Gripper, Front/Back, Up/Down, dan Base.
 
-## ArUco Marker Detection
+## Cara Menjalankan
 
-Program berbasis C++ dan OpenCV untuk mendeteksi ArUco marker dari dictionary **DICT_5X5_1000** melalui kamera IP. Program menampilkan kotak, ID, dan titik pusat setiap marker, serta mencetak ID dan koordinat pusatnya di terminal.
-
-### Cara Menjalankan
+### ArUco Marker Detection
 
 Butuh `g++` dengan C++17 dan OpenCV **4.6 atau lebih lama** beserta modul contrib (`aruco`). OpenCV 4.7 ke atas mengubah API ArUco sehingga kode ini tidak bisa di-compile. Di Ubuntu 24.04:
 
@@ -22,14 +22,7 @@ g++ -std=c++17 arucomarker-detection.cpp -o arucomarker-detection $(pkg-config -
 ./arucomarker-detection
 ```
 
-## PSP Controller
-
-Aplikasi Android buatan MIT App Inventor untuk mengendalikan Mini Rover lewat Bluetooth. Tersedia tombol arah dan stop, serta slider (0–99) untuk Gripper, Front/Back, Up/Down, dan Base.
-
-- `controller/PSP2.apk`: file instalasi aplikasi.
-- `controller/PSP2.aia`: source project App Inventor.
-
-### Cara Menjalankan
+### PSP Controller
 
 1. Salin `controller/PSP2.apk` ke HP Android, lalu instal (izinkan instalasi dari sumber tidak dikenal).
 2. Nyalakan Bluetooth dan *pairing* HP dengan modul Bluetooth rover.
