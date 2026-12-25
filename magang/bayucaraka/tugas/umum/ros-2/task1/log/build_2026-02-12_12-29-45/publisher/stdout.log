@@ -1,0 +1,26 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/location.dir/src/location.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/battery.dir/src/battery.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable battery[0m
+[100%] [32m[1mLinking CXX executable location[0m
+[100%] Built target location
+[100%] Built target battery
+-- Install configuration: ""
+-- Installing: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/location
+-- Set runtime path of "/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/location" to ""
+-- Installing: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/battery
+-- Set runtime path of "/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/battery" to ""
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/package_run_dependencies/publisher
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/parent_prefix_path/publisher
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/ament_prefix_path.sh
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/path.sh
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/path.dsv
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.bash
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.sh
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.zsh
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.dsv
+-- Installing: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/package.dsv
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/packages/publisher
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/cmake/publisherConfig.cmake
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/cmake/publisherConfig-version.cmake
+-- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/package.xml

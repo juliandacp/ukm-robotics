@@ -1,0 +1,25 @@
+[0.010s] Invoking command in '/home/julian/ros-2-assignment-juliandacp/task2/build/subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task2/build/subscriber -- -j16 -l16
+[0.047s] [ 50%] [32mBuilding CXX object CMakeFiles/emergency_analyzer.dir/src/emergency_analyzer.cpp.o[0m
+[5.386s] [100%] [32m[1mLinking CXX executable emergency_analyzer[0m
+[5.647s] [100%] Built target emergency_analyzer
+[5.655s] Invoked command in '/home/julian/ros-2-assignment-juliandacp/task2/build/subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task2/build/subscriber -- -j16 -l16
+[5.656s] Invoking command in '/home/julian/ros-2-assignment-juliandacp/task2/build/subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task2/build/subscriber
+[5.660s] -- Install configuration: ""
+[5.660s] -- Installing: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/lib/subscriber/emergency_analyzer
+[5.663s] -- Set runtime path of "/home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/lib/subscriber/emergency_analyzer" to ""
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/ament_index/resource_index/package_run_dependencies/subscriber
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/ament_index/resource_index/parent_prefix_path/subscriber
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/environment/ament_prefix_path.sh
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/environment/ament_prefix_path.dsv
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/environment/path.sh
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/environment/path.dsv
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/local_setup.bash
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/local_setup.sh
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/local_setup.zsh
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/local_setup.dsv
+[5.663s] -- Installing: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/package.dsv
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/ament_index/resource_index/packages/subscriber
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/cmake/subscriberConfig.cmake
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/cmake/subscriberConfig-version.cmake
+[5.663s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/subscriber/share/subscriber/package.xml
+[5.664s] Invoked command in '/home/julian/ros-2-assignment-juliandacp/task2/build/subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task2/build/subscriber

@@ -1,0 +1,4 @@
+Invoking command in '/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task1/build/subscriber -- -j16 -l16
+Invoked command in '/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task1/build/subscriber -- -j16 -l16
+Invoking command in '/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task1/build/subscriber
+Invoked command in '/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task1/build/subscriber

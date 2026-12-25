@@ -1,0 +1,16 @@
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/lib/subscriber/robot
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/ament_index/resource_index/package_run_dependencies/subscriber
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/ament_index/resource_index/parent_prefix_path/subscriber
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/environment/ament_prefix_path.sh
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/environment/ament_prefix_path.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/environment/path.sh
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/environment/path.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/local_setup.bash
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/local_setup.sh
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/local_setup.zsh
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/local_setup.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/package.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/ament_index/resource_index/packages/subscriber
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/cmake/subscriberConfig.cmake
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/cmake/subscriberConfig-version.cmake
+/home/julian/ros-2-assignment-juliandacp/task1/install/subscriber/share/subscriber/package.xml

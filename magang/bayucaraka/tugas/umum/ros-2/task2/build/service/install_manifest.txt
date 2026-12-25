@@ -1,0 +1,16 @@
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/lib/service/emergency_stop
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/ament_index/resource_index/package_run_dependencies/service
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/ament_index/resource_index/parent_prefix_path/service
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/ament_prefix_path.sh
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/ament_prefix_path.dsv
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/path.sh
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/path.dsv
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.bash
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.sh
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.zsh
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.dsv
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/package.dsv
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/ament_index/resource_index/packages/service
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/cmake/serviceConfig.cmake
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/cmake/serviceConfig-version.cmake
+/home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/package.xml

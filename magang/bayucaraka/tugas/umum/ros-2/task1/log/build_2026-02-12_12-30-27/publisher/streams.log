@@ -1,0 +1,24 @@
+[0.008s] Invoking command in '/home/julian/ros-2-assignment-juliandacp/task1/build/publisher': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task1/build/publisher -- -j16 -l16
+[0.046s] [ 50%] Built target battery
+[0.047s] [100%] Built target location
+[0.061s] Invoked command in '/home/julian/ros-2-assignment-juliandacp/task1/build/publisher' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task1/build/publisher -- -j16 -l16
+[0.062s] Invoking command in '/home/julian/ros-2-assignment-juliandacp/task1/build/publisher': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task1/build/publisher
+[0.067s] -- Install configuration: ""
+[0.067s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/location
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/battery
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/package_run_dependencies/publisher
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/parent_prefix_path/publisher
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/ament_prefix_path.sh
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/ament_prefix_path.dsv
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/path.sh
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/path.dsv
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.bash
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.sh
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.zsh
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.dsv
+[0.068s] -- Installing: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/package.dsv
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/packages/publisher
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/cmake/publisherConfig.cmake
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/cmake/publisherConfig-version.cmake
+[0.069s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/package.xml
+[0.081s] Invoked command in '/home/julian/ros-2-assignment-juliandacp/task1/build/publisher' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task1/build/publisher

@@ -1,0 +1,11 @@
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/uninstall.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/publisher_uninstall.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/temperature.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/speed.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/test.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/edit_cache.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/rebuild_cache.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/list_install_components.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/install.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/install/local.dir
+/home/julian/ros-2-assignment-juliandacp/task2/build/publisher/CMakeFiles/install/strip.dir

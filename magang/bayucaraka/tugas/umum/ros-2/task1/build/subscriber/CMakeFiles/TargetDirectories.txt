@@ -1,0 +1,10 @@
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/uninstall.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/subscriber_uninstall.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/robot.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/test.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/edit_cache.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/rebuild_cache.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/list_install_components.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/install.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/install/local.dir
+/home/julian/ros-2-assignment-juliandacp/task1/build/subscriber/CMakeFiles/install/strip.dir

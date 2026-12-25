@@ -1,0 +1,17 @@
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/location
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/lib/publisher/battery
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/package_run_dependencies/publisher
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/parent_prefix_path/publisher
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/ament_prefix_path.sh
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/ament_prefix_path.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/path.sh
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/environment/path.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.bash
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.sh
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.zsh
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/local_setup.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/package.dsv
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/ament_index/resource_index/packages/publisher
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/cmake/publisherConfig.cmake
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/cmake/publisherConfig-version.cmake
+/home/julian/ros-2-assignment-juliandacp/task1/install/publisher/share/publisher/package.xml

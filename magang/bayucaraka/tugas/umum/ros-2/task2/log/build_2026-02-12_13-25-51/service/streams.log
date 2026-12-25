@@ -1,0 +1,22 @@
+[0.008s] Invoking command in '/home/julian/ros-2-assignment-juliandacp/task2/build/service': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task2/build/service -- -j16 -l16
+[0.049s] [100%] Built target emergency_stop
+[0.060s] Invoked command in '/home/julian/ros-2-assignment-juliandacp/task2/build/service' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/julian/ros-2-assignment-juliandacp/task2/build/service -- -j16 -l16
+[0.061s] Invoking command in '/home/julian/ros-2-assignment-juliandacp/task2/build/service': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task2/build/service
+[0.065s] -- Install configuration: ""
+[0.065s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/lib/service/emergency_stop
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/ament_index/resource_index/package_run_dependencies/service
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/ament_index/resource_index/parent_prefix_path/service
+[0.068s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/ament_prefix_path.sh
+[0.069s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/ament_prefix_path.dsv
+[0.069s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/path.sh
+[0.069s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/environment/path.dsv
+[0.069s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.bash
+[0.069s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.sh
+[0.070s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.zsh
+[0.070s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/local_setup.dsv
+[0.070s] -- Installing: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/package.dsv
+[0.070s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/ament_index/resource_index/packages/service
+[0.070s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/cmake/serviceConfig.cmake
+[0.070s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/cmake/serviceConfig-version.cmake
+[0.070s] -- Up-to-date: /home/julian/ros-2-assignment-juliandacp/task2/install/service/share/service/package.xml
+[0.070s] Invoked command in '/home/julian/ros-2-assignment-juliandacp/task2/build/service' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/julian/ros-2-assignment-juliandacp/task2/build/service
